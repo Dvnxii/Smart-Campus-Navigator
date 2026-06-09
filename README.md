@@ -13,11 +13,11 @@ LayerTechnologyFrontendHTML, CSS, JavaScriptMaps & NavigationGoogle Maps JavaScr
 Project Structure
 Smart-Campus-Navigator/
 │
-├── index.html       # Main entry point
-├── script.js        # Core logic and Google Maps integration
-├── original.js      # Utility / supporting scripts
-├── styles.css       # Styling and layout
-└── schema.sql       # Database schema (locations, routes, etc.)
+├── index.html      
+├── script.js       
+├── original.js     
+├── styles.css      
+└── schema.sql       
 
 Prerequisites
 
